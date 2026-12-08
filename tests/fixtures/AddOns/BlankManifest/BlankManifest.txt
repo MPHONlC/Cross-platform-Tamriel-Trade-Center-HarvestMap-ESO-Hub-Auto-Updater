@@ -1,0 +1,2 @@
+## Title: BlankManifest
+## APIVersion: 101048
