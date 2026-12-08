@@ -59,11 +59,11 @@ switch ($Cmd) {
         $lines = New-Object System.Collections.Generic.List[string]
         foreach ($e in $r.Entries) { $lines.Add("E`t$($e.Guild)`t$($e.Json)" + $(if ($e.Show) { "`t$($e.Show)" } else { "" })) }
         foreach ($e in $r.Sales) { $lines.Add("S`t$($e.Guild)`t$($e.Json)") }
-        foreach ($g in @(@($r.Entries | ForEach-Object { $_.Guild }) + @($r.Sales | ForEach-Object { $_.Guild }) | Sort-Object -Unique)) { $lines.Add("G`t$g") }
+        foreach ($g in @($r.NeedGuild | Sort-Object -Unique)) { $lines.Add("G`t$g") }
         foreach ($k in $r.Stats.Keys) { if ([long]$r.Stats[$k] -gt 0) { $lines.Add("T`t$k`t$($r.Stats[$k])") } }
         foreach ($c in $r.CatNewest.Keys) { $lines.Add("T`t$c`tnewest`t$($r.CatNewest[$c])") }
         foreach ($l in $r.NoId) { $lines.Add("L`t$l") }
-        foreach ($g in $r.Kiosks.Keys) { if (@($r.Entries | Where-Object { $_.Guild -eq $g }).Count -gt 0) { $lines.Add("K`t$g`t$($r.Kiosks[$g][0])`t$($r.Kiosks[$g][1])") } }
+        foreach ($g in $r.Kiosks.Keys) { $lines.Add("K`t$g`t$($r.Kiosks[$g][0])`t$($r.Kiosks[$g][1])") }
         $lines.Add("C`t$($r.Culture)")
         $lines.Add("N`t$($r.Newest)")
         $a = $lines.ToArray(); [Array]::Sort($a, [StringComparer]::Ordinal)
