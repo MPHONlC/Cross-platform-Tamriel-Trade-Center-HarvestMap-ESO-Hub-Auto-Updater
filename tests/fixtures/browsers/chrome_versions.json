@@ -1,0 +1,9 @@
+{
+  "versions": [
+    {
+      "name": "chrome/platforms/win/channels/stable/versions/160.0.8200.5",
+      "version": "160.0.8200.5"
+    }
+  ],
+  "nextPageToken": "1"
+}
