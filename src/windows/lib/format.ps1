@@ -55,7 +55,9 @@ function Show-StatusLine([string]$name, [string]$status) {
 
 function Format-SentLines($lines, [long]$now) {
     $out = New-Object System.Collections.Generic.List[string]
-    foreach ($l in @($lines)) {
+    $i = 0
+    $ordered = @(@($lines) | ForEach-Object { $k = 0L; [void][long]::TryParse(("$_" -split "`t", 2)[0], [ref]$k); [pscustomobject]@{ T = $k; I = $i++; L = "$_" } } | Sort-Object T, I | ForEach-Object { $_.L })
+    foreach ($l in $ordered) {
         $p = "$l" -split "`t", 3
         if ($p.Count -lt 3) { continue }
         $t = 0L; if (-not [long]::TryParse($p[0], [ref]$t)) { continue }
@@ -63,7 +65,7 @@ function Format-SentLines($lines, [long]$now) {
         $ago = if ($s -lt 60) { "now" } else { Get-TTCAgo $s }
         $out.Add(" $ESC[90m[$($p[1]) last seen $(Get-TTCClock $t), $ago]$ESC[0m$($p[2])")
     }
-    return ,$out
+    return $out.ToArray()
 }
 
 function Add-LiveSent($lines) {

@@ -827,7 +827,7 @@ function Show-TTCStatusLines {
 function Invoke-TTCLocalStage {
     $global:TTC_FOUND_NEW = $false
     UIEcho "$ESC[1m$ESC[97m [1/4] Uploading your Local TTC Data $ESC[0m"
-    $ttcSv = "$SAVED_VAR_DIR\TamrielTradeCentre.lua"
+    $ttcSv = (Join-Path $SAVED_VAR_DIR "TamrielTradeCentre.lua")
     $ttcSnap = "$SNAP_DIR\lttc_ttc_snapshot.lua"
     $global:TTC_SAVE_TRIED = if (Test-Path -LiteralPath $ttcSv) { (Get-Item -LiteralPath $ttcSv).LastWriteTimeUtc.Ticks } else { 0 }
 
@@ -895,7 +895,7 @@ function Invoke-TTCLocalStage {
 
 function Invoke-TTCGameClosedUpload {
     if (!$HAS_TTC) { return }
-    $sv = "$SAVED_VAR_DIR\TamrielTradeCentre.lua"
+    $sv = (Join-Path $SAVED_VAR_DIR "TamrielTradeCentre.lua")
     if (!(Test-Path -LiteralPath $sv)) { return }
     if (!(Test-FileNewer $sv "$SNAP_DIR\lttc_ttc_snapshot.lua")) { return }
     UIEcho "`n`n $ESC[33mGame closed. Uploading the TTC listings and sales ESO saved on exit...$ESC[0m"
@@ -908,7 +908,7 @@ function Invoke-TTCGameClosedUpload {
 function Invoke-TTCSavedUpload {
     $global:TTC_SAVE_RAN = $false
     if (!$HAS_TTC) { return }
-    $sv = "$SAVED_VAR_DIR\TamrielTradeCentre.lua"
+    $sv = (Join-Path $SAVED_VAR_DIR "TamrielTradeCentre.lua")
     if (!(Test-Path -LiteralPath $sv)) { return }
     if (!(Test-FileNewer $sv "$SNAP_DIR\lttc_ttc_snapshot.lua")) { return }
     $m = (Get-Item -LiteralPath $sv).LastWriteTimeUtc

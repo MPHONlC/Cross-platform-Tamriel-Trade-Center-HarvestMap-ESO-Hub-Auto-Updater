@@ -112,7 +112,9 @@ function Show-StatusLine([string]$name, [string]$status) {
 
 function Format-SentLines($lines, [long]$now) {
     $out = New-Object System.Collections.Generic.List[string]
-    foreach ($l in @($lines)) {
+    $i = 0
+    $ordered = @(@($lines) | ForEach-Object { $k = 0L; [void][long]::TryParse(("$_" -split "`t", 2)[0], [ref]$k); [pscustomobject]@{ T = $k; I = $i++; L = "$_" } } | Sort-Object T, I | ForEach-Object { $_.L })
+    foreach ($l in $ordered) {
         $p = "$l" -split "`t", 3
         if ($p.Count -lt 3) { continue }
         $t = 0L; if (-not [long]::TryParse($p[0], [ref]$t)) { continue }
@@ -120,7 +122,7 @@ function Format-SentLines($lines, [long]$now) {
         $ago = if ($s -lt 60) { "now" } else { Get-TTCAgo $s }
         $out.Add(" $ESC[90m[$($p[1]) last seen $(Get-TTCClock $t), $ago]$ESC[0m$($p[2])")
     }
-    return ,$out
+    return $out.ToArray()
 }
 
 function Add-LiveSent($lines) {
@@ -4367,7 +4369,7 @@ function Show-TTCStatusLines {
 function Invoke-TTCLocalStage {
     $global:TTC_FOUND_NEW = $false
     UIEcho "$ESC[1m$ESC[97m [1/4] Uploading your Local TTC Data $ESC[0m"
-    $ttcSv = "$SAVED_VAR_DIR\TamrielTradeCentre.lua"
+    $ttcSv = (Join-Path $SAVED_VAR_DIR "TamrielTradeCentre.lua")
     $ttcSnap = "$SNAP_DIR\lttc_ttc_snapshot.lua"
     $global:TTC_SAVE_TRIED = if (Test-Path -LiteralPath $ttcSv) { (Get-Item -LiteralPath $ttcSv).LastWriteTimeUtc.Ticks } else { 0 }
 
@@ -4435,7 +4437,7 @@ function Invoke-TTCLocalStage {
 
 function Invoke-TTCGameClosedUpload {
     if (!$HAS_TTC) { return }
-    $sv = "$SAVED_VAR_DIR\TamrielTradeCentre.lua"
+    $sv = (Join-Path $SAVED_VAR_DIR "TamrielTradeCentre.lua")
     if (!(Test-Path -LiteralPath $sv)) { return }
     if (!(Test-FileNewer $sv "$SNAP_DIR\lttc_ttc_snapshot.lua")) { return }
     UIEcho "`n`n $ESC[33mGame closed. Uploading the TTC listings and sales ESO saved on exit...$ESC[0m"
@@ -4448,7 +4450,7 @@ function Invoke-TTCGameClosedUpload {
 function Invoke-TTCSavedUpload {
     $global:TTC_SAVE_RAN = $false
     if (!$HAS_TTC) { return }
-    $sv = "$SAVED_VAR_DIR\TamrielTradeCentre.lua"
+    $sv = (Join-Path $SAVED_VAR_DIR "TamrielTradeCentre.lua")
     if (!(Test-Path -LiteralPath $sv)) { return }
     if (!(Test-FileNewer $sv "$SNAP_DIR\lttc_ttc_snapshot.lua")) { return }
     $m = (Get-Item -LiteralPath $sv).LastWriteTimeUtc

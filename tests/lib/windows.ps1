@@ -258,6 +258,8 @@ switch ($Cmd) {
         $global:ENABLE_DISPLAY = $false; $global:SILENT = $false; $TTC_DOMAIN = "us.tamrieltradecentre.com"
         Reset-TTCStatus; $FOUND_NEW_DATA = $false; $TEMP_DIR_USED = $false; $global:CONFIG_CHANGED = $false
         function UIEcho($msg) { [Console]::Out.Write("$msg`n") }
+        function Start-Spinner($msg) { }
+        function Stop-Spinner($ok, $msg) { }
         . "$SRC/features/ttc/update.ps1"
         Out-Lines @("notif=$((Get-TTCStatusText) -replace "`n", ' | ') last_check=$($global:TTC_LAST_CHECK) changed=$(if ($global:CONFIG_CHANGED) { 'true' } else { 'false' }) srv=$(To-Num $global:TTC_SRV_VER_NA)/$(To-Num $global:TTC_SRV_VER_EU)")
     }
@@ -324,7 +326,6 @@ switch ($Cmd) {
         Out-Lines @("snapshot=$(if (Test-Path -LiteralPath (Join-Path $SNAP_DIR 'lttc_ttc_snapshot.lua')) { 'yes' } else { 'no' })")
     }
     { $_ -in @("aomslots", "aommerge", "aomcycle", "aomask") } {
-        Invoke-Expression ([regex]::Match((Get-Content -Raw "$SRC/lib/constants.ps1"), "(?s)function Get-Part.*?\n}\n").Value)
         . "$SRC/features/aom/sync.ps1"
     }
     "aomslots" {

@@ -2275,7 +2275,7 @@ sent_lines_format() {
     z="$(date +%z)"
     off=$(( (10#${z:1:2} * 3600 + 10#${z:3:2} * 60) ))
     [ "${z:0:1}" = "-" ] && off=$((-off))
-    printf '%s\n' "$1" | awk -F '\t' -v now="$2" -v off="$off" '
+    printf '%s\n' "$1" | sort -s -t "$(printf '\t')" -k1,1n | awk -F '\t' -v now="$2" -v off="$off" '
         function age(s) { if (s < 60) return "now"; if (s < 3600) return int(s / 60) "m ago"; if (s < 86400) return int(s / 3600) "h " int((s % 3600) / 60) "m ago"; return int(s / 86400) "d ago" }
         function clock(t) { t += off; return sprintf("%02d:%02d", int(t / 3600) % 24, int(t / 60) % 60) }
         NF >= 3 && $1 ~ /^[0-9]+$/ { printf " \033[90m[%s last seen %s, %s]\033[0m%s\n", $2, clock($1), age(now - $1), $3 }'
