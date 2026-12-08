@@ -1,4 +1,4 @@
-#DATABASE VERSION: 2026.10.04.19.22
+#DATABASE VERSION: 2026.12.09.03.12
 100020|3|362|50|Superior (Blue) 3|Ring of Stendarr|Equipment (Armor/Weapon)
 100021|2|359|50|Fine (Green) 2|Necklace of Stendarr|Equipment (Armor/Weapon)
 100037|2|362|50|Fine (Green) 2|Gloves of Stendarr|Equipment (Armor/Weapon)
@@ -2037,10 +2037,10 @@
 119563|4|5|1|Epic (Purple) 4|Master Blacksmithing Writ|Materials/Misc
 119564|4|5|1|Epic (Purple) 4|Master Enchanting Writ|Materials/Misc
 119592|5|6|1|Legendary (Gold) 5|Praxis: Target Skeleton, Humanoid|Furniture Plan
-119594|1|124|1|Normal (White) 1|Attunable Blacksmithing Station|Equipment (Armor/Weapon)
+119594|5|124|1|Legendary (Gold) 5|Attunable Blacksmithing Station|Equipment (Armor/Weapon)
 119680|5|5|1|Legendary (Gold) 5|Master Blacksmithing Writ|Materials/Misc
 119681|4|5|1|Epic (Purple) 4|Master Woodworking Writ|Materials/Misc
-119682|5|5|1|Legendary (Gold) 5|Master Woodworking Writ|Materials/Misc
+119682|4|5|1|Epic (Purple) 4|Master Woodworking Writ|Materials/Misc
 119692|5|124|1|Legendary (Gold) 5|Runebox: Cherry Blossom Branch|Style/Collectible
 119693|4|5|1|Epic (Purple) 4|Master Provisioning Writ|Materials/Misc
 119694|4|5|1|Epic (Purple) 4|Master Clothier Writ|Materials/Misc
@@ -2060,8 +2060,8 @@
 119818|5|5|1|Legendary (Gold) 5|Master Alchemy Writ|Materials/Misc
 119819|5|5|1|Legendary (Gold) 5|Master Alchemy Writ|Materials/Misc
 119820|4|5|1|Epic (Purple) 4|Master Alchemy Writ|Materials/Misc
-119821|1|124|1|Normal (White) 1|Attunable Clothing Station|Equipment (Armor/Weapon)
-119822|1|124|1|Normal (White) 1|Attunable Woodworking Station|Equipment (Armor/Weapon)
+119821|5|124|1|Legendary (Gold) 5|Attunable Clothing Station|Equipment (Armor/Weapon)
+119822|5|124|1|Legendary (Gold) 5|Attunable Woodworking Station|Equipment (Armor/Weapon)
 120008|2|4|1|Fine (Green) 2|Soul Gem, Lesser|Materials/Misc
 120076|1|124|1|Normal (White) 1|Aetherial Ambrosia|Equipment (Armor/Weapon)
 120077|5|6|1|Legendary (Gold) 5|Recipe: Aetherial Ambrosia|Materials/Misc
@@ -3830,7 +3830,7 @@
 137932|4|5|1|Epic (Purple) 4|Crafting Motif 62: Sapiarch Shoulders|Crafting Motif
 137933|4|5|1|Epic (Purple) 4|Crafting Motif 62: Sapiarch Staves|Crafting Motif
 137934|4|5|1|Epic (Purple) 4|Crafting Motif 62: Sapiarch Swords|Crafting Motif
-137947|1|124|1|Normal (White) 1|Attunable Jewelry Crafting Station|Equipment (Armor/Weapon)
+137947|5|124|1|Legendary (Gold) 5|Attunable Jewelry Crafting Station|Equipment (Armor/Weapon)
 137951|1|30|1|Normal (White) 1|Vitrified Malondo|Equipment (Armor/Weapon)
 137953|4|30|1|Epic (Purple) 4|Culanda Lacquer|Equipment (Armor/Weapon)
 137957|1|30|1|Normal (White) 1|Warrior's Heart Ashes|Equipment (Armor/Weapon)
@@ -3991,6 +3991,7 @@
 139458|4|5|1|Epic (Purple) 4|Psijic Glowglobe's Conjectural Writings|Materials/Misc
 139459|4|5|1|Epic (Purple) 4|Psijic Glowglobe's Updated Instructionals|Materials/Misc
 139460|4|5|1|Epic (Purple) 4|Psijic Glowglobe's Wisp Animus|Materials/Misc
+139461|4|5|1|Epic (Purple) 4|Psijic Glowglobe's Crystal Ball|Materials/Misc
 139462|4|5|1|Epic (Purple) 4|Psijic Glowglobe's Meteoric Glass|Materials/Misc
 139463|4|5|1|Epic (Purple) 4|Psijic Glowglobe's Purified Glow Dust|Materials/Misc
 139484|4|5|1|Epic (Purple) 4|Blueprint: Alinor Writing Desk, Noble|Furniture Plan
@@ -5400,7 +5401,7 @@
 154994|3|363|50|Superior (Blue) 3|Senchal Defender's Helm|Equipment (Armor/Weapon)
 154996|2|362|50|Fine (Green) 2|Senchal Defender's Pauldrons|Equipment (Armor/Weapon)
 154997|2|362|50|Fine (Green) 2|Senchal Defender's Girdle|Equipment (Armor/Weapon)
-155021|3|363|50|Superior (Blue) 3|Ring of Marauder's Haste|Equipment (Armor/Weapon)
+155021|4|363|50|Epic (Purple) 4|Ring of Marauder's Haste|Equipment (Armor/Weapon)
 155022|3|363|50|Superior (Blue) 3|Amulet of Marauder's Haste|Equipment (Armor/Weapon)
 155025|3|363|50|Superior (Blue) 3|Sword of Marauder's Haste|Equipment (Armor/Weapon)
 155034|3|363|50|Superior (Blue) 3|Restoration Staff of Marauder's Haste|Equipment (Armor/Weapon)
@@ -7730,7 +7731,7 @@
 176586|1|430|1|Normal (White) 1|Companion's Helmet|Equipment (Armor/Weapon)
 176587|1|430|1|Normal (White) 1|Companion's Jack|Equipment (Armor/Weapon)
 176588|1|430|1|Normal (White) 1|Companion's Arm Cops|Equipment (Armor/Weapon)
-176589|1|430|1|Normal (White) 1|Companion's Belt|Equipment (Armor/Weapon)
+176589|3|430|1|Superior (Blue) 3|Companion's Belt|Equipment (Armor/Weapon)
 176590|1|430|1|Normal (White) 1|Companion's Guards|Equipment (Armor/Weapon)
 176591|1|430|1|Normal (White) 1|Companion's Boots|Equipment (Armor/Weapon)
 176592|1|430|1|Normal (White) 1|Companion's Bracers|Equipment (Armor/Weapon)
@@ -7739,7 +7740,7 @@
 176596|1|430|1|Normal (White) 1|Companion's Girdle|Equipment (Armor/Weapon)
 176597|1|430|1|Normal (White) 1|Companion's Greaves|Equipment (Armor/Weapon)
 176598|1|430|1|Normal (White) 1|Companion's Sabatons|Equipment (Armor/Weapon)
-176599|1|430|1|Normal (White) 1|Companion's Ring|Equipment (Armor/Weapon)
+176599|3|430|1|Superior (Blue) 3|Companion's Ring|Equipment (Armor/Weapon)
 176600|1|430|1|Normal (White) 1|Companion's Necklace|Equipment (Armor/Weapon)
 176601|1|430|1|Normal (White) 1|Companion's Greatsword|Equipment (Armor/Weapon)
 176602|1|430|1|Normal (White) 1|Companion's Battle Axe|Equipment (Armor/Weapon)
@@ -7750,7 +7751,7 @@
 176607|1|430|1|Normal (White) 1|Companion's Bow|Equipment (Armor/Weapon)
 176608|1|430|1|Normal (White) 1|Companion's Dagger|Equipment (Armor/Weapon)
 176609|1|430|1|Normal (White) 1|Companion's Shield|Equipment (Armor/Weapon)
-176610|1|430|1|Normal (White) 1|Companion's Inferno Staff|Equipment (Armor/Weapon)
+176610|3|430|1|Superior (Blue) 3|Companion's Inferno Staff|Equipment (Armor/Weapon)
 176611|1|430|1|Normal (White) 1|Companion's Ice Staff|Equipment (Armor/Weapon)
 176612|1|430|1|Normal (White) 1|Companion's Lightning Staff|Equipment (Armor/Weapon)
 176613|1|430|1|Normal (White) 1|Companion's Restoration Staff|Equipment (Armor/Weapon)
@@ -7823,10 +7824,10 @@
 176723|1|430|1|Normal (White) 1|Companion's Jerkin|Equipment (Armor/Weapon)
 176724|1|430|1|Normal (White) 1|Companion's Robe|Equipment (Armor/Weapon)
 176725|1|430|1|Normal (White) 1|Companion's Epaulets|Equipment (Armor/Weapon)
-176726|1|430|1|Normal (White) 1|Companion's Sash|Equipment (Armor/Weapon)
+176726|3|430|1|Superior (Blue) 3|Companion's Sash|Equipment (Armor/Weapon)
 176727|1|430|1|Normal (White) 1|Companion's Breeches|Equipment (Armor/Weapon)
 176728|1|430|1|Normal (White) 1|Companion's Shoes|Equipment (Armor/Weapon)
-176729|1|430|1|Normal (White) 1|Companion's Gloves|Equipment (Armor/Weapon)
+176729|3|430|1|Superior (Blue) 3|Companion's Gloves|Equipment (Armor/Weapon)
 176730|1|430|1|Normal (White) 1|Companion's Helmet|Equipment (Armor/Weapon)
 176731|1|430|1|Normal (White) 1|Companion's Jack|Equipment (Armor/Weapon)
 176733|1|430|1|Normal (White) 1|Companion's Belt|Equipment (Armor/Weapon)
@@ -8109,6 +8110,7 @@
 177132|1|429|1|Normal (White) 1|Companion's Bracers|Equipment (Armor/Weapon)
 177133|1|429|1|Normal (White) 1|Companion's Helm|Equipment (Armor/Weapon)
 177134|1|429|1|Normal (White) 1|Companion's Cuirass|Equipment (Armor/Weapon)
+177135|2|429|1|Fine (Green) 2|Companion's Pauldrons|Equipment (Armor/Weapon)
 177139|1|429|1|Normal (White) 1|Companion's Ring|Equipment (Armor/Weapon)
 177140|1|429|1|Normal (White) 1|Companion's Necklace|Equipment (Armor/Weapon)
 177141|1|429|1|Normal (White) 1|Companion's Greatsword|Equipment (Armor/Weapon)
@@ -9670,6 +9672,7 @@
 189882|3|363|50|Superior (Blue) 3|Mara's Balm Helm|Equipment (Armor/Weapon)
 189884|3|363|50|Superior (Blue) 3|Mara's Balm Pauldrons|Equipment (Armor/Weapon)
 189885|3|363|50|Superior (Blue) 3|Mara's Balm Girdle|Equipment (Armor/Weapon)
+189887|4|363|50|Epic (Purple) 4|Mara's Balm Mace|Equipment (Armor/Weapon)
 189890|3|363|50|Superior (Blue) 3|Mara's Balm Maul|Equipment (Armor/Weapon)
 189899|3|363|50|Superior (Blue) 3|Mara's Balm Cuirass|Equipment (Armor/Weapon)
 189905|1|359|50|Normal (White) 1|Mara's Balm Girdle|Equipment (Armor/Weapon)
@@ -9859,6 +9862,7 @@
 190910|4|5|1|Epic (Purple) 4|Crafting Motif 119: Blessed Inheritor Bows|Crafting Motif
 190911|4|5|1|Epic (Purple) 4|Crafting Motif 119: Blessed Inheritor Chests|Crafting Motif
 190913|4|5|1|Epic (Purple) 4|Crafting Motif 119: Blessed Inheritor Gloves|Crafting Motif
+190914|4|5|1|Epic (Purple) 4|Crafting Motif 119: Blessed Inheritor Helmets|Crafting Motif
 190915|4|5|1|Epic (Purple) 4|Crafting Motif 119: Blessed Inheritor Legs|Crafting Motif
 190916|4|5|1|Epic (Purple) 4|Crafting Motif 119: Blessed Inheritor Maces|Crafting Motif
 190917|4|5|1|Epic (Purple) 4|Crafting Motif 119: Blessed Inheritor Shields|Crafting Motif
@@ -10932,6 +10936,7 @@
 203349|3|4|1|Superior (Blue) 3|Praxis: Apocrypha Post, Stone|Furniture Plan
 203350|3|4|1|Superior (Blue) 3|Praxis: Apocrypha Fence, Large Stone|Furniture Plan
 203351|2|3|1|Fine (Green) 2|Praxis: Apocrypha Fence, Curved Stone|Furniture Plan
+203352|2|3|1|Fine (Green) 2|Praxis: Apocrypha Post, Small Stone|Furniture Plan
 203353|2|3|1|Fine (Green) 2|Praxis: Apocrypha Fence, Stone|Furniture Plan
 203360|5|6|1|Legendary (Gold) 5|Crafting Motif 126: Shardborn Style|Crafting Motif
 203361|4|5|1|Epic (Purple) 4|Crafting Motif 126: Shardborn Axes|Crafting Motif
@@ -13624,7 +13629,7 @@
 223707|1|432|1|Normal (White) 1|Companion's Ring|Equipment (Armor/Weapon)
 223708|1|432|1|Normal (White) 1|Companion's Ring|Equipment (Armor/Weapon)
 223709|1|432|1|Normal (White) 1|Companion's Ring|Equipment (Armor/Weapon)
-223710|1|432|1|Normal (White) 1|Companion's Ring|Equipment (Armor/Weapon)
+223710|5|432|1|Legendary (Gold) 5|Companion's Ring|Equipment (Armor/Weapon)
 223772|3|4|1|Superior (Blue) 3|Solstice Treasure Map VI|Materials/Misc
 223773|3|4|1|Superior (Blue) 3|Solstice Treasure Map IV|Materials/Misc
 223774|3|4|1|Superior (Blue) 3|Solstice Treasure Map V|Materials/Misc
@@ -13869,6 +13874,7 @@
 225112|2|3|1|Fine (Green) 2|Blueprint: Birdhouse, Small Red|Furniture Plan
 225113|2|3|1|Fine (Green) 2|Blueprint: Birdhouse, Small Green|Furniture Plan
 225114|3|4|1|Superior (Blue) 3|Design: Apple Pie, Lattice Crust|Furniture Plan
+225117|3|4|1|Superior (Blue) 3|Formula: Mushroom Planter, Barrel Stand|Furniture Plan
 225130|2|3|1|Fine (Green) 2|Blueprint: Breton Pillar, Wooden Interior|Furniture Plan
 225161|3|4|1|Superior (Blue) 3|Praxis: High Elf Wall, Ancient Ornate|Furniture Plan
 225166|2|3|1|Fine (Green) 2|Praxis: High Elf Column, Tall Ancient Ornate|Furniture Plan
@@ -13908,6 +13914,7 @@
 226898|3|4|1|Superior (Blue) 3|Blueprint: Driftwood Divider, Folding|Furniture Plan
 226899|3|4|1|Superior (Blue) 3|Blueprint: Driftwood Arrangement, Hanging|Furniture Plan
 226900|3|4|1|Superior (Blue) 3|Design: Scrimshaw, Horn|Furniture Plan
+226947|4|5|1|Epic (Purple) 4|Chameleon Tincture Phial|Materials/Misc
 227061|5|6|1|Legendary (Gold) 5|Antiquity Lead: Echoes of Aldmeris|Materials/Misc
 227063|5|6|1|Legendary (Gold) 5|Antiquity Lead: Brazier of Frozen Flame|Materials/Misc
 227079|4|5|1|Epic (Purple) 4|Antiquity Lead: Dagon's Scalding Gibbet|Materials/Misc
@@ -13978,7 +13985,7 @@
 26802|3|28|1|Superior (Blue) 3|Frost Mirriam|Equipment (Armor/Weapon)
 26841|5|309|50|Legendary (Gold) 5|Superb Glyph of Foulness|Equipment (Armor/Weapon)
 26844|5|365|50|Legendary (Gold) 5|Truly Superb Glyph of Shock|Equipment (Armor/Weapon)
-26845|5|309|50|Legendary (Gold) 5|Superb Glyph of Crushing|Equipment (Armor/Weapon)
+26845|2|309|50|Fine (Green) 2|Superb Glyph of Crushing|Equipment (Armor/Weapon)
 26847|5|309|50|Legendary (Gold) 5|Superb Glyph of Disease Resist|Equipment (Armor/Weapon)
 26848|5|370|50|Legendary (Gold) 5|Truly Superb Glyph of Flame|Equipment (Armor/Weapon)
 26849|5|309|50|Legendary (Gold) 5|Superb Glyph of Flame Resist|Equipment (Armor/Weapon)
@@ -14474,7 +14481,7 @@
 44776|1|2|1|Normal (White) 1|Pact Stone Trebuchet|Materials/Misc
 4478|1|30|1|Normal (White) 1|Shadowhide Scraps|Equipment (Armor/Weapon)
 44809|1|308|50|Normal (White) 1|Essence of Ravage Stamina|Equipment (Armor/Weapon)
-44812|4|30|3|Epic (Purple) 4|Sip of Ravage Health|Equipment (Armor/Weapon)
+44812|1|308|50|Normal (White) 1|Essence of Ravage Health|Equipment (Armor/Weapon)
 44813|1|30|40|Normal (White) 1|Solution of Cowardice|Equipment (Armor/Weapon)
 44814|4|308|50|Epic (Purple) 4|Essence of Spell Protection|Equipment (Armor/Weapon)
 4482|1|30|1|Normal (White) 1|Calcinium Ore|Equipment (Armor/Weapon)
@@ -14686,8 +14693,8 @@
 45300|5|308|50|Legendary (Gold) 5|Rubedite Sword|Equipment (Armor/Weapon)
 45301|5|365|50|Legendary (Gold) 5|Rubedite Battle Axe|Equipment (Armor/Weapon)
 45302|1|308|50|Normal (White) 1|Rubedite Maul|Equipment (Armor/Weapon)
-45303|5|365|50|Legendary (Gold) 5|Rubedite Greatsword|Equipment (Armor/Weapon)
-45304|5|365|50|Legendary (Gold) 5|Rubedite Dagger|Equipment (Armor/Weapon)
+45303|1|308|50|Normal (White) 1|Rubedite Greatsword|Equipment (Armor/Weapon)
+45304|1|365|50|Normal (White) 1|Rubedite Dagger|Equipment (Armor/Weapon)
 45305|4|308|50|Epic (Purple) 4|Rubedite Cuirass|Equipment (Armor/Weapon)
 45306|5|365|50|Legendary (Gold) 5|Rubedite Sabatons|Equipment (Armor/Weapon)
 45307|5|365|50|Legendary (Gold) 5|Rubedite Gauntlets|Equipment (Armor/Weapon)
@@ -14715,7 +14722,7 @@
 45329|1|365|50|Normal (White) 1|Ruby Ash Inferno Staff|Equipment (Armor/Weapon)
 45330|1|308|50|Normal (White) 1|Ruby Ash Ice Staff|Equipment (Armor/Weapon)
 45331|5|365|50|Legendary (Gold) 5|Ruby Ash Lightning Staff|Equipment (Armor/Weapon)
-45332|5|308|50|Legendary (Gold) 5|Ruby Ash Restoration Staff|Equipment (Armor/Weapon)
+45332|1|365|50|Normal (White) 1|Ruby Ash Restoration Staff|Equipment (Armor/Weapon)
 45333|5|365|50|Legendary (Gold) 5|Rubedite Axe|Equipment (Armor/Weapon)
 45334|4|308|50|Epic (Purple) 4|Rubedite Mace|Equipment (Armor/Weapon)
 45335|4|308|50|Epic (Purple) 4|Rubedite Sword|Equipment (Armor/Weapon)
@@ -14725,27 +14732,27 @@
 45339|5|365|50|Legendary (Gold) 5|Rubedite Dagger|Equipment (Armor/Weapon)
 45340|4|365|50|Epic (Purple) 4|Rubedite Cuirass|Equipment (Armor/Weapon)
 45341|5|365|50|Legendary (Gold) 5|Rubedite Sabatons|Equipment (Armor/Weapon)
-45342|5|365|50|Legendary (Gold) 5|Rubedite Gauntlets|Equipment (Armor/Weapon)
+45342|1|365|50|Normal (White) 1|Rubedite Gauntlets|Equipment (Armor/Weapon)
 45343|1|365|50|Normal (White) 1|Rubedite Helm|Equipment (Armor/Weapon)
-45344|5|365|50|Legendary (Gold) 5|Rubedite Greaves|Equipment (Armor/Weapon)
+45344|1|365|50|Normal (White) 1|Rubedite Greaves|Equipment (Armor/Weapon)
 45345|5|308|50|Legendary (Gold) 5|Rubedite Pauldron|Equipment (Armor/Weapon)
-45346|4|365|50|Epic (Purple) 4|Rubedite Girdle|Equipment (Armor/Weapon)
-45347|5|365|50|Legendary (Gold) 5|Ancestor Silk Robe|Equipment (Armor/Weapon)
-45348|5|365|50|Legendary (Gold) 5|Ancestor Silk Shoes|Equipment (Armor/Weapon)
+45346|1|308|50|Normal (White) 1|Rubedite Girdle|Equipment (Armor/Weapon)
+45347|1|365|50|Normal (White) 1|Ancestor Silk Robe|Equipment (Armor/Weapon)
+45348|1|308|50|Normal (White) 1|Ancestor Silk Shoes|Equipment (Armor/Weapon)
 45349|1|308|50|Normal (White) 1|Ancestor Silk Gloves|Equipment (Armor/Weapon)
-45350|5|365|50|Legendary (Gold) 5|Ancestor Silk Hat|Equipment (Armor/Weapon)
+45350|1|365|50|Normal (White) 1|Ancestor Silk Hat|Equipment (Armor/Weapon)
 45351|5|365|50|Legendary (Gold) 5|Ancestor Silk Breeches|Equipment (Armor/Weapon)
 45352|1|308|50|Normal (White) 1|Ancestor Silk Jerkin|Equipment (Armor/Weapon)
-45353|5|365|50|Legendary (Gold) 5|Ancestor Silk Epaulets|Equipment (Armor/Weapon)
-45354|5|365|50|Legendary (Gold) 5|Ancestor Silk Sash|Equipment (Armor/Weapon)
+45353|1|365|50|Normal (White) 1|Ancestor Silk Epaulets|Equipment (Armor/Weapon)
+45354|1|365|50|Normal (White) 1|Ancestor Silk Sash|Equipment (Armor/Weapon)
 45355|4|365|50|Epic (Purple) 4|Ruby Ash Bow|Equipment (Armor/Weapon)
-45356|5|365|50|Legendary (Gold) 5|Rubedo Leather Jack|Equipment (Armor/Weapon)
+45356|1|365|50|Normal (White) 1|Rubedo Leather Jack|Equipment (Armor/Weapon)
 45357|1|365|50|Normal (White) 1|Rubedo Leather Boots|Equipment (Armor/Weapon)
-45358|5|365|50|Legendary (Gold) 5|Rubedo Leather Bracers|Equipment (Armor/Weapon)
-45359|5|365|50|Legendary (Gold) 5|Rubedo Leather Helmet|Equipment (Armor/Weapon)
-45360|5|365|50|Legendary (Gold) 5|Rubedo Leather Guards|Equipment (Armor/Weapon)
-45361|5|365|50|Legendary (Gold) 5|Rubedo Leather Arm Cops|Equipment (Armor/Weapon)
-45362|5|365|50|Legendary (Gold) 5|Rubedo Leather Belt|Equipment (Armor/Weapon)
+45358|1|365|50|Normal (White) 1|Rubedo Leather Bracers|Equipment (Armor/Weapon)
+45359|1|365|50|Normal (White) 1|Rubedo Leather Helmet|Equipment (Armor/Weapon)
+45360|1|365|50|Normal (White) 1|Rubedo Leather Guards|Equipment (Armor/Weapon)
+45361|1|365|50|Normal (White) 1|Rubedo Leather Arm Cops|Equipment (Armor/Weapon)
+45362|1|365|50|Normal (White) 1|Rubedo Leather Belt|Equipment (Armor/Weapon)
 45363|5|365|50|Legendary (Gold) 5|Ruby Ash Shield|Equipment (Armor/Weapon)
 45364|4|365|50|Epic (Purple) 4|Ruby Ash Inferno Staff|Equipment (Armor/Weapon)
 45365|4|308|50|Epic (Purple) 4|Ruby Ash Ice Staff|Equipment (Armor/Weapon)
@@ -14962,7 +14969,7 @@
 45850|1|20|1|Normal (White) 1|Ta|Equipment (Armor/Weapon)
 45851|2|21|6|Fine (Green) 2|Jejota|Equipment (Armor/Weapon)
 45852|3|22|11|Superior (Blue) 3|Denata|Equipment (Armor/Weapon)
-45853|5|23|16|Legendary (Gold) 5|Rekuta|Equipment (Armor/Weapon)
+45853|4|23|16|Epic (Purple) 4|Rekuta|Equipment (Armor/Weapon)
 45854|5|24|21|Legendary (Gold) 5|Kuta|Equipment (Armor/Weapon)
 45855|1|20|5|Normal (White) 1|Jora|Equipment (Armor/Weapon)
 45856|1|20|10|Normal (White) 1|Porade|Equipment (Armor/Weapon)
@@ -15086,6 +15093,7 @@
 46018|2|3|1|Fine (Green) 2|Recipe: Seaflower Tea|Materials/Misc
 46019|2|3|1|Fine (Green) 2|Recipe: Mead de Menthe|Materials/Misc
 46020|2|3|1|Fine (Green) 2|Recipe: Torval Mint Tea|Materials/Misc
+46021|2|3|1|Fine (Green) 2|Recipe: Pink Profundity|Materials/Misc
 46022|2|3|1|Fine (Green) 2|Recipe: Ginkgo Tonic|Materials/Misc
 46023|2|3|1|Fine (Green) 2|Recipe: Ginseng Tonic|Materials/Misc
 46024|2|3|1|Fine (Green) 2|Recipe: Tonsil Tingle Tonic|Materials/Misc
@@ -18155,6 +18163,7 @@
 95976|4|364|50|Epic (Purple) 4|Dagger of the Trainee|Equipment (Armor/Weapon)
 95977|3|363|50|Superior (Blue) 3|Bow of the Trainee|Equipment (Armor/Weapon)
 95978|2|362|50|Fine (Green) 2|Inferno Staff of the Trainee|Equipment (Armor/Weapon)
+95979|3|362|50|Superior (Blue) 3|Ice Staff of the Trainee|Equipment (Armor/Weapon)
 95980|3|363|50|Superior (Blue) 3|Lightning Staff of the Trainee|Equipment (Armor/Weapon)
 95981|3|363|50|Superior (Blue) 3|Restoration Staff of the Trainee|Equipment (Armor/Weapon)
 95982|4|364|50|Epic (Purple) 4|Shield of the Trainee|Equipment (Armor/Weapon)
@@ -18969,7 +18978,7 @@
 99808|2|362|50|Fine (Green) 2|Spinner's Shield|Equipment (Armor/Weapon)
 99811|2|362|50|Fine (Green) 2|Spinner's Gloves|Equipment (Armor/Weapon)
 99816|2|362|50|Fine (Green) 2|Spinner's Sash|Equipment (Armor/Weapon)
-99838|4|364|50|Epic (Purple) 4|Thunderbug's Ring|Equipment (Armor/Weapon)
+99838|2|359|50|Fine (Green) 2|Thunderbug's Ring|Equipment (Armor/Weapon)
 99839|1|359|50|Normal (White) 1|Thunderbug's Necklace|Equipment (Armor/Weapon)
 99846|3|363|50|Superior (Blue) 3|Thunderbug's Dagger|Equipment (Armor/Weapon)
 99859|2|362|50|Fine (Green) 2|Thunderbug's Girdle|Equipment (Armor/Weapon)
@@ -19166,6 +19175,7 @@ KIOSK|Bodsa Manas|The Bazaar - Fargrave|2136|
 KIOSK|Bols Thirandus|Elden Root - Grahtwood|445|620.197%3B682.777
 KIOSK|Borgrara|Morkul Stronghold - Wrothgar|954|472.871%3B359.609
 KIOSK|Brara Hlaalo|Daggerfall - Glenumbra|63|480.792%3B389.708
+KIOSK|Brighortan|Markarth - The Reach|1858|745.346%3B782.579
 KIOSK|Camyaale|Marbruk - Greenshade|387|772.277%3B700.203
 KIOSK|Canda|Rawl'kha - Reaper's March|312|479.207%3B636.837
 KIOSK|Carillda|Vulkhel Guard - Auridon|243|692.355%3B701.774
