@@ -138,7 +138,7 @@ None is a system or login file. Take a piece out and you lose that feature: no s
 
 Scans of this release's files:
 
-- [Linux script](https://www.virustotal.com/gui/file/5563687e420cb53b5081b70dd5bfb1a13c26027d2379996607eb804392c671ad): `Linux_Tamriel_Trade_Center.sh`
+- [Linux script](https://www.virustotal.com/gui/file/e500c8b2b78027dcbb04ab12e2bbcb0ed25b03fd026c63c1be8ad64681b51185?nocache=1): `Linux_Tamriel_Trade_Center.sh`
 - [Linux official clients script](https://www.virustotal.com/gui/file/bdf3b5b7c16909930627d264109f3772b3804d45b1632402af134feda284a874): `Linux_Tamriel_Official_Clients.sh`
 - [macOS script](https://www.virustotal.com/gui/file/8fb3ce4fb2492b5deb21d987fa4d91df21eebeb7b33ca1e3e1a40ad09ad96491): `macOS_Tamriel_Trade_Center.sh`
 - [Windows script](https://www.virustotal.com/gui/file/0d715c4d08f0058372d2e6bb1b5abb0f9e3f6eb3b467ef26b799c16c26dda81c): `Windows_Tamriel_Trade_Center.bat`
