@@ -136,12 +136,23 @@ One crowdsourced rule matches, "Potential Suspicious Change to Sensitive/Critica
 
 None is a system or login file. Take a piece out and you lose that feature: no saved settings, no add-on installs, or no autostart. The `chmod 600` is a safeguard, not a risk; removing it would leave your saved token less protected, not more.
 
-Scans of this release's files:
+**Scans of this release's files:**
 
 - [Linux script](https://www.virustotal.com/gui/file/e500c8b2b78027dcbb04ab12e2bbcb0ed25b03fd026c63c1be8ad64681b51185?nocache=1): `Linux_Tamriel_Trade_Center.sh`
 - [Linux official clients script](https://www.virustotal.com/gui/file/bdf3b5b7c16909930627d264109f3772b3804d45b1632402af134feda284a874): `Linux_Tamriel_Official_Clients.sh`
 - [macOS script](https://www.virustotal.com/gui/file/5686235f12a01ed3c796edcfc55647fae42650b142f1fcb085ea76ec6a28d0e6?nocache=1): `macOS_Tamriel_Trade_Center.sh`
 - [Windows script](https://www.virustotal.com/gui/file/34eb019214c7451dae17f0935613a55e13445b8b4d3049525f2c5c39843a29fb?nocache=1): `Windows_Tamriel_Trade_Center.bat`
+
+**How to compare scan / SHA-256:**
+
+1. Run the script and locate the **`Script SHA-256`** value printed in the terminal output (shown at the bottom of the screenshots below).
+2. Open the corresponding VirusTotal scan link above for your script.
+3. Verify that the `Script SHA-256` from your terminal matches the SHA-256 hash listed on VirusTotal.
+
+[![Screenshot-From-2026-12-11-17-51-57](https://i.postimg.cc/DfW4F4d0/Screenshot-From-2026-12-11-17-51-57.png)](https://postimages.org/)
+[![Screenshot-From-2026-12-11-17-59-21](https://i.postimg.cc/MThQg1TQ/Screenshot-From-2026-12-11-17-59-21.png)](https://postimages.org/)
+[![Screenshot-From-2026-12-11-19-39-00](https://i.postimg.cc/d3CnkqpL/Screenshot-From-2026-12-11-19-39-00.png)](https://postimages.org/)
+[![Screenshot-From-2026-12-11-17-59-55](https://i.postimg.cc/j5fT3TPT/Screenshot-From-2026-12-11-17-59-55.png)](https://postimages.org/)
 
 Each script shows the SHA-256 of its own file under the title every time it starts, and the log's Version line ends with it. If it matches the hash on the scan page, you're running the exact file that was scanned.
 
