@@ -135,6 +135,17 @@ None is a system or login file. Take a piece out and you lose that feature: no s
 [*][url=https://www.virustotal.com/gui/file/34eb019214c7451dae17f0935613a55e13445b8b4d3049525f2c5c39843a29fb?nocache=1]Windows script[/url] [COLOR="Gray"][i](Windows_Tamriel_Trade_Center.bat)[/i][/COLOR]
 [/LIST]
 
+[b]How to compare scan / SHA-256:[/b]
+[LIST=1]
+[*]Run the script and check the [b]Script SHA-256[/b] line printed in your terminal output (shown at the bottom of the screenshots below).
+[*]Open the matching VirusTotal link above for your script or file.
+[*]Confirm that the SHA-256 hash printed by the script matches the SHA-256 hash shown on the VirusTotal report page.
+[/LIST]
+[url=https://postimages.org/][img]https://i.postimg.cc/DfW4F4d0/Screenshot-From-2026-12-11-17-51-57.png[/img][/url]
+[url=https://postimages.org/][img]https://i.postimg.cc/MThQg1TQ/Screenshot-From-2026-12-11-17-59-21.png[/img][/url]
+[url=https://postimages.org/][img]https://i.postimg.cc/d3CnkqpL/Screenshot-From-2026-12-11-19-39-00.png[/img][/url]
+[url=https://postimages.org/][img]https://i.postimg.cc/j5fT3TPT/Screenshot-From-2026-12-11-17-59-55.png[/img][/url]
+
 Each script shows the SHA-256 of its own file under the title every time it starts, and the log's Version line ends with it. If it matches the hash on the scan page, you're running the exact file that was scanned.
 
 To check by hand: [color=#00FFFF]sha256sum <file>[/color] on Linux, [color=#00FFFF]shasum -a 256 <file>[/color] on macOS, [color=#00FFFF]certutil -hashfile <file> SHA256[/color] on Windows.
