@@ -140,7 +140,7 @@ Scans of this release's files:
 
 - [Linux script](https://www.virustotal.com/gui/file/e500c8b2b78027dcbb04ab12e2bbcb0ed25b03fd026c63c1be8ad64681b51185?nocache=1): `Linux_Tamriel_Trade_Center.sh`
 - [Linux official clients script](https://www.virustotal.com/gui/file/bdf3b5b7c16909930627d264109f3772b3804d45b1632402af134feda284a874): `Linux_Tamriel_Official_Clients.sh`
-- [macOS script](https://www.virustotal.com/gui/file/8fb3ce4fb2492b5deb21d987fa4d91df21eebeb7b33ca1e3e1a40ad09ad96491): `macOS_Tamriel_Trade_Center.sh`
+- [macOS script](https://www.virustotal.com/gui/file/5686235f12a01ed3c796edcfc55647fae42650b142f1fcb085ea76ec6a28d0e6?nocache=1): `macOS_Tamriel_Trade_Center.sh`
 - [Windows script](https://www.virustotal.com/gui/file/0d715c4d08f0058372d2e6bb1b5abb0f9e3f6eb3b467ef26b799c16c26dda81c): `Windows_Tamriel_Trade_Center.bat`
 
 Each script shows the SHA-256 of its own file under the title every time it starts, and the log's Version line ends with it. If it matches the hash on the scan page, you're running the exact file that was scanned.
