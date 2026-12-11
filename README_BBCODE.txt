@@ -129,10 +129,10 @@ One crowdsourced rule matches, "Potential Suspicious Change to Sensitive/Critica
 None is a system or login file. Take a piece out and you lose that feature: no saved settings, no add-on installs, or no autostart. The chmod 600 is a safeguard, not a risk; removing it would leave your saved token less protected, not more.
 [b]Scans of this release's files:[/b]
 [LIST]
-[*][url=https://www.virustotal.com/gui/file/5563687e420cb53b5081b70dd5bfb1a13c26027d2379996607eb804392c671ad]Linux script[/url] [COLOR="Gray"][i](Linux_Tamriel_Trade_Center.sh)[/i][/COLOR]
+[*][url=https://www.virustotal.com/gui/file/e500c8b2b78027dcbb04ab12e2bbcb0ed25b03fd026c63c1be8ad64681b51185?nocache=1]Linux script[/url] [COLOR="Gray"][i](Linux_Tamriel_Trade_Center.sh)[/i][/COLOR]
 [*][url=https://www.virustotal.com/gui/file/bdf3b5b7c16909930627d264109f3772b3804d45b1632402af134feda284a874]Linux official clients script[/url] [COLOR="Gray"][i](Linux_Tamriel_Official_Clients.sh)[/i][/COLOR]
-[*][url=https://www.virustotal.com/gui/file/8fb3ce4fb2492b5deb21d987fa4d91df21eebeb7b33ca1e3e1a40ad09ad96491]macOS script[/url] [COLOR="Gray"][i](macOS_Tamriel_Trade_Center.sh)[/i][/COLOR]
-[*][url=https://www.virustotal.com/gui/file/0d715c4d08f0058372d2e6bb1b5abb0f9e3f6eb3b467ef26b799c16c26dda81c]Windows script[/url] [COLOR="Gray"][i](Windows_Tamriel_Trade_Center.bat)[/i][/COLOR]
+[*][url=https://www.virustotal.com/gui/file/5686235f12a01ed3c796edcfc55647fae42650b142f1fcb085ea76ec6a28d0e6?nocache=1]macOS script[/url] [COLOR="Gray"][i](macOS_Tamriel_Trade_Center.sh)[/i][/COLOR]
+[*][url=https://www.virustotal.com/gui/file/34eb019214c7451dae17f0935613a55e13445b8b4d3049525f2c5c39843a29fb?nocache=1]Windows script[/url] [COLOR="Gray"][i](Windows_Tamriel_Trade_Center.bat)[/i][/COLOR]
 [/LIST]
 
 Each script shows the SHA-256 of its own file under the title every time it starts, and the log's Version line ends with it. If it matches the hash on the scan page, you're running the exact file that was scanned.
